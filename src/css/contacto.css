@@ -1,0 +1,160 @@
+.contact-form {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    margin: 0 auto;
+    width: 80%;
+    background-color: white;
+    gap: 2rem;
+    border-radius: 24px;
+    box-sizing: border-box;
+    padding: 1rem;
+    box-shadow: 0 7px 8px rgba(0, 0, 0, 1);
+    height: 400px;
+}
+
+.formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.formulario input {
+    box-sizing: border-box;
+    padding: 1rem;
+    border-radius: 10px;
+    box-shadow: 0 7px 8px rgba(0, 0, 0, 0.5);
+
+}
+
+.formulario textarea {
+    box-sizing: border-box;
+    padding: 1rem;
+    border-radius: 10px;
+    box-shadow: 0 7px 8px rgba(0, 0, 0, 0.5);
+}
+
+.formulario button {
+    width: 60%;
+    box-sizing: border-box;
+    color: white;
+    font-size: 16px;
+    padding: .8rem ;
+    border-radius: 12px;
+    background-color: #d19457;
+    box-shadow: 0 7px 8px rgba(0, 0, 0, 0.5);
+    transition: .4s all;
+}
+
+.formulario button:hover {
+    background-color: #9e7042;
+}
+
+.separador {
+    background-color: black;
+    width: 1px;
+    height: 100%;
+}
+
+.redes-sociales {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 1rem;
+}
+
+.social-med {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+}
+.social-med img {
+    width: 40px;
+}
+
+
+
+/* Tablets */
+@media (max-width: 768px) {
+    .contact-form {
+        flex-direction: column;   /* apila formulario y redes */
+        align-items: center;
+        height: auto;             /* deja que crezca según contenido */
+        gap: 2rem;
+        padding: 2rem;
+        width: 95%;
+    }
+
+    .separador {
+        display: block;        /* fuerza a que se muestre */
+        width: 100%;           /* línea horizontal */
+        height: 1px;
+        background-color: black;
+        margin: 1rem 0;        
+    }
+
+    .formulario {
+        width: 100%;              /* ocupa todo el ancho */
+    }
+
+    .formulario input,
+    .formulario textarea,
+    .formulario button {
+        width: 100%;              /* inputs y botón ocupan todo el ancho */
+    }
+
+    .redes-sociales {
+        width: 100%;
+        align-items: center;      /* centramos íconos en tablets */
+    }
+
+    .social-med {
+        font-size: 18px;
+    }
+
+    .social-med img {
+        width: 35px;
+    }
+}
+
+/* Móviles */
+@media (max-width: 480px) {
+    .contact-form {
+        width: 100%;
+        padding: 1rem;
+    }
+
+    .separador {
+        display: block;
+        width: 100%;
+        height: 1px;
+        background-color: black;
+        margin: 0.5rem 0;
+    }
+
+    .formulario input,
+    .formulario textarea {
+        font-size: 14px;
+        padding: 0.8rem;
+    }
+
+    .formulario button {
+        font-size: 14px;
+        padding: 0.6rem;
+        width: 100%;              /* botón centrado y ancho completo */
+    }
+
+    .redes-sociales {
+        gap: 0.5rem;
+    }
+
+    .social-med {
+        font-size: 16px;
+    }
+
+    .social-med img {
+        width: 30px;
+    }
+}

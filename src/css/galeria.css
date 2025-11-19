@@ -1,0 +1,112 @@
+    .galeria-contenedor {
+    margin: 0 auto;
+    width: 80%;
+    }
+
+    .contenedor-imagen {
+    display: flex;
+    flex-direction: column;
+    }
+
+    .bloque-superior {
+    display: flex;
+    gap: 1rem;
+    }
+
+    .foto1 {
+    flex: 2.7;
+    }
+
+    .foto2 {
+    flex: 1.5;
+    }
+
+    .foto1 img {
+    width: 100%;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 6px 9px rgba(0, 0, 0, 0.8);
+
+    }
+
+    .foto2 img {
+    width: 91%;
+    height: 99%;
+    border-radius: 12px;
+    box-shadow: 0 6px 9px rgba(0, 0, 0, 0.8);
+    }
+
+    .bloque-inferior {
+    display: flex;
+    gap: 1rem;
+    width: 100%;
+    margin-top: 1rem;
+    }
+
+    .bloque-inferior img {
+    width: 23%;
+    border-radius: 12px;
+    box-shadow: 0 6px 9px rgba(0, 0, 0, 0.9);
+    }
+
+
+    /* Tablets */
+@media (max-width: 768px) {
+    .galeria-contenedor {
+        width: 95%; /* más flexible */
+    }
+
+    .bloque-superior {
+        flex-direction: column; /* apila foto1 y foto2 */
+    }
+
+    .foto1,
+    .foto2 {
+        flex: unset; /* quitamos proporciones rígidas */
+        width: 100%;
+    }
+
+    .foto2 img {
+        width: 100%; /* que ocupe todo el ancho */
+        height: auto; /* ajusta altura automáticamente */
+    }
+
+    .bloque-inferior {
+        flex-wrap: wrap; /* permite que las fotos bajen */
+        justify-content: center;
+    }
+
+    .bloque-inferior img {
+        width: 45%; /* dos imágenes por fila */
+        height: auto;
+    }
+}
+
+/* Móviles */
+@media (max-width: 480px) {
+    .galeria-contenedor {
+        width: 100%;
+    }
+
+    .bloque-superior {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+
+    .foto1 img,
+    .foto2 img {
+        width: 100%;
+        height: auto;
+    }
+
+    .bloque-inferior {
+        flex-direction: column; /* apila todas las fotos */
+        gap: 0.5rem;
+    }
+
+    .bloque-inferior img {
+        width: 100%; /* cada imagen ocupa todo el ancho */
+        height: auto;
+    }
+}
+

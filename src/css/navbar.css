@@ -1,0 +1,113 @@
+.contenedor-nav {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    background-color: rgb(255, 253, 253);
+    border-radius: 24px;
+    width: 50%;
+    margin: 0 auto;
+    padding: 0 2rem;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.6);
+    margin-bottom: 3rem;
+}
+
+.logo-nav {
+    display: flex;
+    align-items: center;
+}
+
+.logo-nav img {
+    width: 80px;
+}
+
+.secciones-nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.secciones-nav nav {
+    display: flex;
+    gap: 2rem;
+}
+
+.secciones-nav nav a {
+    color: black;
+    text-decoration: none;
+    font-size: 22px;
+    font-weight: 550;
+}
+
+/* Botón hamburguesa */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-top: 3rem;
+  width: 30px;
+  height: 25px;
+  cursor: pointer;
+  gap: 6px;
+  z-index: 1001; /* encima del menú */
+}
+
+.hamburger span {
+  height: 3px;
+  width: 100%;
+  background: black;
+  border-radius: 2px;
+  transition: all 0.4s ease;
+}
+
+/* Estado abierto → se convierte en X */
+.hamburger.open span:nth-child(1) {
+  transform: rotate(45deg) translate(5px, 5px);
+}
+
+.hamburger.open span:nth-child(2) {
+  opacity: 0; /* desaparece la línea del medio */
+}
+
+.hamburger.open span:nth-child(3) {
+  transform: rotate(-45deg) translate(6px, -6px);
+}
+
+/* Menú responsive */
+@media (max-width: 768px) {
+  .hamburger {
+    display: flex;
+  }
+
+  .secciones-nav {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    height: 100%;
+    width: 70%;
+    background-color: rgb(255, 253, 253);
+    flex-direction: column;
+    gap: 1.5rem;
+    padding: 2rem;
+    box-shadow: -4px 0 8px rgba(0,0,0,0.6);
+    transition: right 0.4s ease-in-out;
+    z-index: 1000;
+  }
+
+  .secciones-nav.open {
+    right: 0;
+  }
+
+  .secciones-nav nav {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    align-items: flex-start;
+  }
+
+  .secciones-nav nav a {
+    font-size: 18px;
+    text-decoration: none;
+    color: black;
+  }
+}

@@ -1,0 +1,84 @@
+.carrusel-section {
+    display: flex;
+    width: 70%;
+    margin: 0 auto;
+    height: 320px;
+    z-index: 1;
+    position: relative;
+    gap: .5rem;
+    
+
+}
+
+.subtitle {
+    background-color: white;
+    box-sizing: border-box;
+    padding: .5rem;
+    width: 35%;
+    text-align: center;
+    margin: 0 auto;
+    border-radius: 24px;
+    transform: skewX(-10deg);
+    margin-bottom: 2rem;
+}
+
+.carrusel-section img{
+    width: 0;
+    flex-grow: 1;
+    object-fit: cover;
+    opacity: .8;
+    transition: .5s ease;
+    border-radius: 24px;
+    box-shadow: 0 6px 9px rgba(0, 0, 0, 0.8);
+
+}
+
+.carrusel-section img:hover{
+    cursor: pointer;
+    width: 140px;
+    opacity: 1;
+    box-shadow: 0 6px 9px rgba(0, 0, 0, 1);
+
+}
+
+/* Tablets */
+@media (max-width: 768px) {
+    .carrusel-section {
+        width: 95%;
+        flex-wrap: wrap;       /* imágenes se acomodan en varias filas */
+        justify-content: center;
+        min-height: 180px;
+        margin-bottom: 7rem;
+    }
+
+    .subtitle {
+        width: 80%;
+        font-size: 1rem;
+    }
+
+    .carrusel-section img {
+        flex-grow: unset;      /* evita que se estiren demasiado */
+        width: 45%;            /* dos imágenes por fila */
+        max-height: 200px;
+    }
+}
+
+/* Móviles */
+@media (max-width: 480px) {
+    .carrusel-section {
+        flex-direction: column; /* apila imágenes */
+        align-items: center;
+        gap: 1rem;
+        margin-bottom: 3rem;
+    }
+
+    .subtitle {
+        width: 90%;
+        font-size: 0.9rem;
+    }
+
+    .carrusel-section img {
+        width: 90%;            /* cada imagen ocupa casi todo el ancho */
+        max-height: 180px;
+    }
+}
