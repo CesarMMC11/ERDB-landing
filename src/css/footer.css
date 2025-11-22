@@ -29,7 +29,13 @@
     width: 90%;
     border: 1px solid #c9731c;
     border-radius: 100%;
-    box-shadow: 0 7px 8px rgba(192, 108, 12, 0.9);
+    box-shadow: 0 6px 7px rgba(192, 108, 12, 0.9);
+    transition: all .5s;
+}
+
+.img-logo img:hover {
+    border: 1px solid white;
+    box-shadow: 0 7px 8px rgba(245, 244, 243, 0.9);
 }
 
 .info-footer ul{

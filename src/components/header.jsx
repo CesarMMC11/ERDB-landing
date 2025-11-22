@@ -6,7 +6,7 @@ function Header() {
         <>
         <div className='contenedor-header'>
             <div className='title-header'>
-                <h1>EL RINCÓN DEL BARISTA</h1>
+                <h2>Somos tu mejor elección</h2>
             </div>
             <div className='text-header'>
                 <p>Somos el rincón favorito de los amantes del café. 
